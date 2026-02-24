@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./img/main-logo.png">
+    <title>AM portfolio</title>
+    <script src="gsap/gsap.min.js" defer></script>
+    <script src="gsap/ScrollTrigger.min.js" defer></script>
+    <script src="gsap/ScrollSmoother.min.js" defer></script>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+<div class="wrapper">
+    <div class="content">
+    <nav class="nav animated-block">
+        <div class="container">
+            <div class="nav-row">
+                <a href="./index.html" class="logo animated-block"><strong>Portfoli0</strong> </a>
+
+                <button class="dark-mode-btn">
+                    <img src="./img/icons/sun.svg" alt="Light mode" class="dark-mode-btn__icon">
+                    <img src="./img/icons/moon.svg" alt="Dark mode" class="dark-mode-btn__icon">
+                </button>
+
+                <ul class="nav-list">
+                    <button id="openModalBtn">CV</button>
+                    <li class="nav-list__item animated-block"><a href="./index.html" class="nav-list__link nav-list__link--active">Projects</a></li>
+                    <li class="nav-list__item animated-block"><a href="./skills.html" class="nav-list__link">Skills</a></li>
+                    <li class="nav-list__item animated-block"><a href="./contacts.html" class="nav-list__link">Contacts</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header">
+        <div class="header__wrapper">
+            <h1 class="header__title animated-block">
+                <strong>Hi, my name is <em>Artem,</em></strong><br>
+                I’m a front-end developer,
+            </h1>
+            <div class="header__text animated-block">
+                <p>who is passionate about learning and creating.</p>
+            </div>
+        </div>
+    </header>
+    <div id="myModal" class="modal">
+        <!-- Содержимое модального окна -->
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="./img/cv.png" alt="Пример изображения" style="max-width: 100%; height: auto;">
+        </div>
+    </div>
+
+    <main class="section ">
+        <div class="container animated-block">
+            <h2 class="title-1 animated-block">Projects</h2>
+            <ul class="projects">
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/EuroPokerMasters/">
+                        <img src="./img/projects/EuroPokerMasters.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Euro Poker Masters</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/GameStudioPoland-2.0--1-/">
+                        <img src="./img/projects/Donut_Games.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Donut Games</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/Global-Holdem/">
+                        <img src="./img/projects/GlobalHoldem.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Global Holdem</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/instasino-test/">
+                        <img src="./img/projects/instasino.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Instasino Nl</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/lizaro-shop-test/">
+                        <img src="./img/projects/lizaro.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Lizaro</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://sweetbonstudio.com/">
+                        <img src="./img/projects/SweetBonStudio.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">SweetBonStudio</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/Bite-Haven/">
+                        <img src="./img/projects/Bite-Haven.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Bite-Haven</h3>
+                    </a>
+                </li>
+<!--                <li class="project animated-block">-->
+<!--                    <a target="_blank" href="https://dine-vista.com/">-->
+<!--                        <img src="./img/projects/Dine-Vista.png" alt="Project img" class="project__img">-->
+<!--                        <h3 class="project__title">Dine-Vista</h3>-->
+<!--                    </a>-->
+<!--                </li>-->
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/RoyalAstryx/">
+                        <img src="./img/projects/RoyalAstryx.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">RoyalAstryx</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/CrystalTyrant/">
+                        <img src="./img/projects/CrystalTyrant.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">CrystalTyrant</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://corvinarello.com/">
+                        <img src="./img/projects/Corvinarello.png" alt="Project img" class="project__img">
+                        <h3 class="project__title">Corvinarello</h3>
+                    </a>
+                </li>
+
+
+
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/DigitalAgency/index.html">
+                        <img src="./img/projects/digitalAgency.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">Digital Agency</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/Influenzilla/">
+                        <img src="./img/projects/gradient.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">Influence Website</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/Starboard/">
+                        <img src="./img/projects/starboard.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">Starboard Website</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/TailwindWeb/">
+                        <img src="./img/projects/tailwind.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">Tailwind Website</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/yoga/">
+                        <!--                        <img src="./img/projects/yoga.jpg" alt="Project img" class="project__img">-->
+                        <img src="./img/projects/yoga.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">YogaSpace website</h3>
+                    </a>
+                </li>
+                <li class="project animated-block">
+                    <a target="_blank" href="https://artemmak0756.github.io/landing/">
+                        <img src="./img/projects/landing.jpg" alt="Project img" class="project__img">
+                        <h3 class="project__title">Slowly landing</h3>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__wrapper">
+                <ul class="social">
+                    <li class="social__item"><a href="#!"><img src="./img/icons/instagram.svg" alt="Link"></a></li>
+                    <li class="social__item"><a href="https://github.com/ArtemMak0756"><img src="./img/icons/gitHub.svg" alt="Link"></a></li>
+<!--                    <li class="social__item"><a href="#!"><img src="./img/icons/linkedIn.svg" alt="Link"></a></li>-->
+                </ul>
+                <div class="copyright">
+                    <p>© 2025 Copyright</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/main.js" defer></script>
+
+
+    </div>
+    </div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const animatedBlocks = document.querySelectorAll(".animated-block");
+        const DISABLE_AT = 500;
+
+        // If small screen — show everything instantly, no observer
+        if (window.matchMedia(`(max-width: ${DISABLE_AT}px)`).matches) {
+            animatedBlocks.forEach(block => block.classList.add("visible"));
+            return;
+        }
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach((entry, idx) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add("visible");
+                    }, idx * 120);
+
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.18 });
+
+        animatedBlocks.forEach(block => observer.observe(block));
+    });
+</script>
+
+</body>
+</html>
